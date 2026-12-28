@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunday Art Studio | Art & Painting Classes</title>
+
+<style>
+* { box-sizing:border-box; margin:0; padding:0; }
+
+body {
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+  background:#fffaf5;
+  color:#44384b;
+  line-height:1.6;
+}
+
+header {
+  background:#f8dff0;
+  padding:20px;
+  text-align:center;
+}
+
+header h1 {
+  color:#754b83;
+  font-size:32px;
+}
+
+header p { color:#765d76; }
+
+nav {
+  background:#79558b;
+  padding:13px;
+  text-align:center;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+nav a {
+  color:white;
+  text-decoration:none;
+  margin:0 12px;
+  font-weight:bold;
+  font-size:14px;
+}
+
+.hero {
+  padding:65px 20px;
+  text-align:center;
+  background:linear-gradient(120deg,#fbe4ef,#eee2ff,#fff0d8);
+}
+
+.hero h2 {
+  font-size:36px;
+  color:#714b85;
+  margin-bottom:12px;
+}
+
+.hero p {
+  max-width:600px;
+  margin:0 auto 22px;
+}
+
+.btn {
+  display:inline-block;
+  background:#79558b;
+  color:white;
+  padding:12px 25px;
+  border-radius:25px;
+  text-decoration:none;
+  border:none;
+  cursor:pointer;
+  font-size:16px;
+}
+
+section {
+  padding:45px 20px;
+  max-width:1050px;
+  margin:auto;
+}
+
+.section-title {
+  text-align:center;
+  color:#79558b;
+  font-size:27px;
+  margin-bottom:25px;
+}
+
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:18px;
+}
+
+.card {
+  background:white;
+  padding:23px;
+  border-radius:16px;
+  box-shadow:0 3px 14px #ddd1e2;
+  text-align:center;
+}
+
+.card .emoji { font-size:38px; }
+
+.card h3 { color:#79558b; margin:8px 0; }
+
+.info {
+  background:#f8eaf3;
+  border-radius:15px;
+  padding:25px;
+  margin:15px 0;
+}
+
+form {
+  background:white;
+  padding:25px;
+  border-radius:18px;
+  box-shadow:0 3px 16px #dfd2e3;
+  max-width:700px;
+  margin:auto;
+}
+
+label {
+  display:block;
+  font-weight:bold;
+  margin:14px 0 5px;
+}
+
+input, select, textarea {
+  width:100%;
+  padding:12px;
+  border:1px solid #d6c4dc;
+  border-radius:8px;
+  font-size:15px;
+  background:#fffdfd;
+}
+
+textarea { resize:vertical; }
+
+.checks label {
+  font-weight:normal;
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  margin:7px 12px 7px 0;
+}
+
+.checks input { width:auto; }
+
+form button {
+  width:100%;
+  margin-top:20px;
+}
+
+.small {
+  font-size:13px;
+  color:#716575;
+  margin-top:12px;
+}
+
+footer {
+  text-align:center;
+  background:#79558b;
+  color:white;
+  padding:25px;
+  margin-top:30px;
+}
+
+footer a { color:white; }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🎨 Sunday Art Studio</h1>
+  <p>Imagine • Create • Paint • Enjoy</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#classes">Classes</a>
+  <a href="#schedule">Schedule</a>
+  <a href="#register">Register</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+  <h2>Let Your Creativity Bloom!</h2>
+  <p>
+    Welcome to Sunday Art Studio! A fun and creative place
+    where young artists can explore painting, drawing,
+    colouring and handmade crafts.
+  </p>
+  <a class="btn" href="#register">Register for Sunday Classes ✨</a>
+</div>
+
+<section id="classes">
+  <h2 class="section-title">🌈 What Will You Learn?</h2>
+
+  <div class="cards">
+    <div class="card">
+      <div class="emoji">🖌️</div>
+      <h3>Painting</h3>
+      <p>Watercolour, poster colour and creative painting.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">✏️</div>
+      <h3>Drawing</h3>
+      <p>Easy drawing, sketching and colouring techniques.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">✂️</div>
+      <h3>Paper Craft</h3>
+      <p>Beautiful handmade decorations and creative projects.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🌸</div>
+      <h3>Creative Art</h3>
+      <p>Nature art, leaf printing, rangoli and DIY activities.</p>
+    </div>
+  </div>
+</section>
+
+<section id="schedule">
+  <h2 class="section-title">📅 Sunday Class Details</h2>
+
+  <div class="info">
+    <p><b>Day:</b> Every Sunday</p>
+    <p><b>Time:</b>12noon-1pm</p>
+    <p><b>Age Groups:</b> 5–7, 8–10 and 11–15 years</p>
+    <p><b>Venue:</b> LD-122, Sector-D, Sachiwalay colony, Kanpur Road, Lucknow (226012)</p>
+    <p><b>Fees: 40rs/sunday</b></p>
+    <p><b>Class Type:</b>[Offline Art & Craft Workshop]</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">🎒 What Should Students Bring?</h2>
+  <div class="info">
+    <p>• Drawing book or A4 sheets</p>
+    <p>• Pencil, eraser and sharpener</p>
+    <p>• Crayons or colour pencils</p>
+    <p>• Watercolour or poster colours (as informed)</p>
+    <p>• Water bottle and an apron or old shirt</p>
+    <p>Basic materials will be explained before each class.</p>
+  </div>
+</section>
+
+<section id="register">
+  <h2 class="section-title">📝 Student Registration</h2>
+  <p style="text-align:center;margin-bottom:20px">
+    Parents/guardians can fill in the form below to request a place.
+  </p>
+
+  <!-- Replace YOUR_EMAIL with the class organiser's email.
+       FormSubmit will send an activation email first. -->
+
+  <form action="https://formsubmit.co/YOUR_EMAIL"
+        method="POST">
+
+    <input type="hidden" name="_subject"
+           value="New Sunday Art Studio Registration">
+
+    <input type="hidden" name="_captcha" value="true">
+
+    <label>Student's Full Name *</label>
+    <input type="text" name="Student Name"
+           placeholder="Enter student's name" required>
+
+    <label>Student's Age *</label>
+    <select name="Age" required>
+      <option value="">Select age group</option>
+      <option>5–7 years</option>
+      <option>8–10 years</option>
+      <option>11–13 years</option>
+      <option>14–15 years</option>
+    </select>
+
+    <label>Parent / Guardian Name *</label>
+    <input type="text" name="Parent Name"
+           placeholder="Enter parent's name" required>
+
+    <label>Parent / Guardian Contact Number *</label>
+    <input type="tel" name="Parent Phone"
+           placeholder="10-digit phone number"
+           pattern="[0-9]{10}" required>
+
+    <label>Parent / Guardian Email</label>
+    <input type="email" name="Parent Email"
+           placeholder="Enter email address">
+
+    <label>Which activities are you interested in?</label>
+    <div class="checks">
+      <label><input type="checkbox" name="Activities[]" value="Painting"> Painting</label>
+      <label><input type="checkbox" name="Activities[]" value="Drawing"> Drawing</label>
+      <label><input type="checkbox" name="Activities[]" value="Colouring"> Colouring</label>
+      <label><input type="checkbox" name="Activities[]" value="Paper Craft"> Paper Craft</label>
+      <label><input type="checkbox" name="Activities[]" value="Rangoli"> Rangoli</label>
+      <label><input type="checkbox" name="Activities[]" value="All Activities"> All Activities</label>
+    </div>
+
+    <label>Previous Art Experience</label>
+    <select name="Experience">
+      <option value="">Select an option</option>
+      <option>Beginner</option>
+      <option>Some experience</option>
+      <option>Experienced</option>
+    </select>
+
+    <label>Preferred Sunday</label>
+    <input type="date" name="Preferred Sunday">
+
+    <label>Any Questions or Special Requests?</label>
+    <textarea name="Message" rows="4"
+      placeholder="Write your message here..."></textarea>
+
+    <div class="checks">
+      <label>
+        <input type="checkbox" name="Guardian Consent"
+               value="Yes" required>
+        I am the parent/guardian and agree to be contacted
+        about this registration.
+      </label>
+    </div>
+
+    <p class="small">
+      Submitting this form is a registration request,
+      not a confirmation of admission. The organiser
+      will contact the parent/guardian.
+    </p>
+
+    <button class="btn" type="submit">
+      Submit Registration 🎨
+    </button>
+  </form>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">💌 Contact Us</h2>
+  <div class="info" style="text-align:center">
+    <p>Have questions about our Sunday art classes?</p>
+    <p><b>Phone:</b>8756838222</p>
+    <p><b>Email:</b>sunday.art.studio.1109@gmail.com</p>
+    <p><b>Location: LD-122, Sector-D, Sachiwalay colony, Kanpur Road, Lucknow (226012)</b></p>
+  </div>
+</section>
+
+<footer>
+  <h3>🎨 Sunday Art Studio</h3>
+  <p>Every Child Is An Artist!</p>
+  <p>© 2026 Sunday Art Studio</p>
+</footer>
+
+</body>
+</html>
